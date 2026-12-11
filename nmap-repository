@@ -1,0 +1,15 @@
+nmap-repository/
+├── README.md
+├── docs/
+│   ├── 01-installation-and-windows-setup.md
+│   ├── 02-scan-commands-and-flags.md
+│   ├── 03-practical-results-analysis.md
+│   └── 04-troubleshooting-and-best-practices.md
+├── screenshots/
+│   ├── nmap --version.jpeg
+│   ├── 2nd-scanning.jpeg
+│   └── 1st-scanning.jpeg
+├── scan-outputs/
+│   └── windows-scan-notes.md
+└── report/
+    └── Assignment_3_Nmap_Report.docx
